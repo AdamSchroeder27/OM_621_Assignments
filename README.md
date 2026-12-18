@@ -162,7 +162,7 @@ If I were to continue working on this project, I would like to use some of the i
 
 To explore the Python analysis, open the notebook located in the notebooks folder. The notebook uses Pandas and Plotnine, and the corresponding dataset is located in the data folder.
 
-To interact with the dashboard and its slicers, download the Power BI report from the pbi folder and open it in Power BI Desktop. If refreshing the report, the data source paths may need to be updated to match the location of 
+To interact with the dashboard and its slicers, download the Power BI report from the pbi folder and open it in Power BI Desktop. If refreshing the report, the data source paths may need to be updated to match the location of the downloaded datasets. 
 
 ## References
 
