@@ -1,5 +1,3 @@
-# OM_621_Assignments
-Transportation Cost Estimation and Forecasting Using Python and Power BI
 ## Accessing the Project
 
 To explore the Python analysis, open the notebook located in the notebooks folder. The notebook uses Pandas and Plotnine, and the corresponding dataset is located in the data folder.
