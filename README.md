@@ -1,8 +1,4 @@
-## Accessing the Project
-
-To explore the Python analysis, open the notebook located in the notebooks folder. The notebook uses Pandas and Plotnine, and the corresponding dataset is located in the data folder.
-
-To interact with the dashboard and its slicers, download the Power BI report from the pbi folder and open it in Power BI Desktop. If refreshing the report, the data source paths may need to be updated to match the location of the downloaded datasets.
+the downloaded datasets.
 
 # OM 621 Assignments: Transportation Cost Estimation and Forecasting
 
@@ -163,6 +159,12 @@ If I were to continue working on this project, I would like to use some of the i
 - `notebooks/` — Python notebook containing the analysis and visualizations.
 - `plots/` — Refined Python visualizations and Assignment 1 storyboard.
 - `pbi/` — Power BI report and dashboard screenshots.
+
+## Accessing the Project
+
+To explore the Python analysis, open the notebook located in the notebooks folder. The notebook uses Pandas and Plotnine, and the corresponding dataset is located in the data folder.
+
+To interact with the dashboard and its slicers, download the Power BI report from the pbi folder and open it in Power BI Desktop. If refreshing the report, the data source paths may need to be updated to match the location of 
 
 ## References
 
