@@ -1,5 +1,3 @@
-the downloaded datasets.
-
 # OM 621 Assignments: Transportation Cost Estimation and Forecasting
 
 ## Executive Summary
